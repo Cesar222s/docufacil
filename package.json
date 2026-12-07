@@ -1,0 +1,40 @@
+{
+  "name": "docufacil",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev --host 127.0.0.1",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "pretest:e2e": "npm run build",
+    "lint": "eslint .",
+    "typecheck": "nuxt typecheck",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "jszip": "3.10.2",
+    "@lucide/vue": "1.86.0",
+    "nuxt": "3.21.11",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.5.438",
+    "tailwindcss": "4.3.5",
+    "vue": "3.5.46"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "0.7.6",
+    "@playwright/test": "1.65.2",
+    "@types/node": "25.3.0",
+    "eslint": "9.39.5",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12",
+    "vue-tsc": "3.3.14"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "esbuild@0.27.2": true
+  }
+}
