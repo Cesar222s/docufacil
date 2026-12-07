@@ -152,5 +152,7 @@ const tools = [
         />
       </div>
     </section>
+
+    <AdSlot aria-label="Publicidad de DocuFácil" />
   </div>
 </template>

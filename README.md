@@ -38,6 +38,7 @@ Para Playwright, instala Chromium una vez con `npx playwright install chromium`.
 3. Publica el contenido de `.output/public/` en Netlify, Cloudflare Pages, Vercel u otro servicio de hosting estático.
 
 La generación crea el HTML prerenderizado, `/sitemap.xml` y `/robots.txt`. Antes de publicar un dominio, verifica que ambos archivos apunten a la URL definitiva.
+La propiedad de Search Console de `https://docufacil-ivory.vercel.app/` se verifica mediante la etiqueta meta configurada en `nuxt.config.ts`. Después de desplegar, completa la verificación en Search Console y envía `https://docufacil-ivory.vercel.app/sitemap.xml`.
 
 ## Estructura
 
@@ -71,9 +72,12 @@ El proyecto incluye:
 
 Antes de publicar, revisa y adapta estas páginas a la razón social, domicilio y canal de contacto reales del responsable del sitio.
 
-## Preparación para Google AdSense
+## Google AdSense
 
-La integración está preparada pero desactivada por defecto. No carga scripts ni espacios publicitarios mientras `NUXT_PUBLIC_ADSENSE_ENABLED=false`.
+La integración está desactivada por defecto en desarrollo local. En producción, configúrala
+únicamente después de que Google apruebe el sitio y de revisar los requisitos de consentimiento
+aplicables. La página principal y las herramientas muestran espacios publicitarios cuando la
+variable de activación está habilitada.
 
 Variables públicas disponibles:
 
@@ -86,6 +90,7 @@ Antes de activar AdSense:
 1. Sustituye el dominio local por el dominio definitivo.
 2. Completa razón social, contacto y páginas legales reales.
 3. Registra y aprueba el dominio en la cuenta de AdSense.
-4. Configura consentimiento y aviso de cookies si corresponde a la jurisdicción y al tipo de medición utilizado.
-5. Ejecuta compilación y pruebas en producción.
-6. Verifica que los anuncios no interfieran con los controles PDF ni cubran contenido esencial.
+4. Publica el registro de `public/ads.txt` y verifica su estado en AdSense.
+5. Configura una CMP certificada por Google e integrada con TCF para anuncios personalizados en el EEE, Reino Unido y Suiza.
+6. Ejecuta compilación y pruebas en producción.
+7. Verifica que los anuncios no interfieran con los controles PDF ni cubran contenido esencial.

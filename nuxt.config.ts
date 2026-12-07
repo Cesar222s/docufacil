@@ -52,6 +52,10 @@ export default defineNuxtConfig({
           content:
             'Organiza y combina tus documentos PDF gratis. Tus archivos se procesan localmente y nunca se suben a un servidor.',
         },
+        {
+          name: 'google-site-verification',
+          content: 'u1eeeU8dJ5K-gDBtjRS4rRghztHmvsEafYv7UqYO-eU',
+        },
         { name: 'theme-color', content: '#f8fafc' },
       ],
     },

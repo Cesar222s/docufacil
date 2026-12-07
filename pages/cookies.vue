@@ -22,10 +22,27 @@ useSeoMeta({
     updated="7 de diciembre de 2026"
   >
     <section>
-      <h2>Uso actual</h2>
+      <h2>Uso de cookies y publicidad</h2>
       <p>
-        Las herramientas no utilizan cookies para leer, subir o almacenar documentos. El procesamiento
-        ocurre en memoria dentro del navegador durante la sesión de uso.
+        Las herramientas no utilizan cookies para leer, subir o almacenar documentos. El
+        procesamiento ocurre en memoria dentro del navegador durante la sesión de uso. Google
+        AdSense y sus partners pueden utilizar cookies o tecnologías similares para publicar y
+        medir anuncios, prevenir fraude y, según la configuración de consentimiento y la región,
+        personalizar la publicidad.
+      </p>
+      <p>
+        Puedes administrar la personalización en
+        <a
+          href="https://myadcenter.google.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Mi centro de anuncios de Google</a>
+        y consultar cómo Google utiliza datos en su
+        <a
+          href="https://policies.google.com/technologies/ads"
+          target="_blank"
+          rel="noopener noreferrer"
+        >información sobre publicidad</a>.
       </p>
     </section>
 
@@ -35,15 +52,6 @@ useSeoMeta({
         Algunas funciones pueden depender de almacenamiento temporal del navegador o cachés creadas
         por el sistema para cargar recursos de forma eficiente. Los documentos no se almacenan mediante
         una base de datos ni se sincronizan con un servidor.
-      </p>
-    </section>
-
-    <section>
-      <h2>Cookies de terceros futuras</h2>
-      <p>
-        Actualmente no usamos Google AdSense ni analítica publicitaria. Si dichas tecnologías se
-        activan posteriormente, se actualizará esta política y se presentará el aviso correspondiente
-        antes de su uso.
       </p>
     </section>
 

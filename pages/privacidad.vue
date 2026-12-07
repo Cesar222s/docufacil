@@ -48,12 +48,28 @@ useSeoMeta({
     </section>
 
     <section>
-      <h2>Publicidad y medición futura</h2>
+      <h2>Publicidad con Google AdSense</h2>
       <p>
-        Actualmente DocuFácil no muestra anuncios ni utiliza analítica publicitaria. El proyecto
-        incluye la estructura técnica necesaria para Google AdSense, pero la integración permanece
-        desactivada hasta que se configure un editor aprobado y se activen los controles legales
-        correspondientes.
+        DocuFácil puede mostrar anuncios mediante Google AdSense. Google y sus partners pueden
+        procesar identificadores del dispositivo o navegador, dirección IP, páginas visitadas e
+        interacciones, y usar cookies o tecnologías similares para publicar anuncios, medir su
+        rendimiento y prevenir fraude. Consulta la
+        <a
+          href="https://policies.google.com/privacy"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Política de privacidad de Google</a>
+        y administra la personalización desde
+        <a
+          href="https://myadcenter.google.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Mi centro de anuncios</a>.
+      </p>
+      <p>
+        Para usuarios del Espacio Económico Europeo, Reino Unido y Suiza, Google exige una
+        plataforma de gestión del consentimiento certificada por Google e integrada con el TCF
+        cuando se sirven anuncios personalizados.
       </p>
     </section>
 
