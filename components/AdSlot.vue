@@ -8,13 +8,14 @@ const props = defineProps<{
 }>()
 
 const runtimeConfig = useRuntimeConfig()
+const adsenseEnabled: unknown = runtimeConfig.public.adsenseEnabled
+const client = computed(() => String(runtimeConfig.public.adsenseClient ?? ''))
+const slot = computed(() => String(runtimeConfig.public.adsenseSlot ?? ''))
 const enabled = computed(
   () =>
-    runtimeConfig.public.adsenseEnabled === 'true'
-    && /^ca-pub-\d+$/.test(runtimeConfig.public.adsenseClient as string),
+    (adsenseEnabled === true || adsenseEnabled === 'true')
+    && /^ca-pub-\d+$/.test(client.value),
 )
-const client = computed(() => runtimeConfig.public.adsenseClient as string)
-const slot = computed(() => runtimeConfig.public.adsenseSlot as string)
 
 useHead({
   script: enabled.value
